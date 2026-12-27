@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Scholar Citation Recovery"
+  short_description: "Find missing papers and reconcile split citations"
+  default_prompt: "Use $google-scholar-citation-recovery to audit my Google Scholar profile for missing papers and split citations. Show evidence and proposed changes before editing."
